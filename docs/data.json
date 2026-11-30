@@ -1,7 +1,7 @@
 {
  "schema_version": 2,
  "provider": "HKJC_GRAPHQL",
- "generated_at": "2026-11-29T23:40:37Z",
+ "generated_at": "2026-11-30T00:32:00Z",
  "matches": {
   "50080328": {
    "id": "50080328",
@@ -6842,7 +6842,7 @@
    "competition": "挪威超級聯賽",
    "kickoff_utc": "2026-11-30T18:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-11-29T23:39:33Z",
+   "last_seen": "2026-11-30T00:30:55Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50081052": {
@@ -6908,7 +6908,7 @@
    "competition": "葡萄牙超級聯賽",
    "kickoff_utc": "2026-11-30T20:15:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-11-29T23:39:33Z",
+   "last_seen": "2026-11-30T00:30:55Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50081442": {
@@ -145528,35 +145528,6 @@
  ],
  "runs": [
   {
-   "time": "2026-11-22T20:56:24Z",
-   "requests": 5,
-   "matches_returned": 48,
-   "matches_with_odds": 16,
-   "quotes_received": 48,
-   "changes_saved": 4,
-   "partial": true,
-   "market_status": {
-    "HAD": {
-     "status": "ok",
-     "fixtures": 49,
-     "pools": 48
-    },
-    "HDC": {
-     "status": "error",
-     "http_status": 400
-    },
-    "HIL": {
-     "status": "error",
-     "http_status": 400
-    }
-   },
-   "quotes_by_market": {
-    "HAD": 48,
-    "HDC": 0,
-    "HIL": 0
-   }
-  },
-  {
    "time": "2026-11-22T22:54:08Z",
    "requests": 3,
    "matches_returned": 40,
@@ -150007,6 +149978,35 @@
      "status": "ok",
      "fixtures": 16,
      "pools": 16
+    },
+    "HDC": {
+     "status": "error",
+     "http_status": 400
+    },
+    "HIL": {
+     "status": "error",
+     "http_status": 400
+    }
+   },
+   "quotes_by_market": {
+    "HAD": 6,
+    "HDC": 0,
+    "HIL": 0
+   }
+  },
+  {
+   "time": "2026-11-30T00:32:00Z",
+   "requests": 5,
+   "matches_returned": 15,
+   "matches_with_odds": 2,
+   "quotes_received": 6,
+   "changes_saved": 0,
+   "partial": true,
+   "market_status": {
+    "HAD": {
+     "status": "ok",
+     "fixtures": 15,
+     "pools": 15
     },
     "HDC": {
      "status": "error",
