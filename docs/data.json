@@ -1,7 +1,7 @@
 {
  "schema_version": 2,
  "provider": "HKJC_GRAPHQL",
- "generated_at": "2026-12-19T20:00:38Z",
+ "generated_at": "2026-12-19T20:38:15Z",
  "matches": {
   "50080328": {
    "id": "50080328",
@@ -17050,7 +17050,7 @@
    "competition": "德國乙組聯賽",
    "kickoff_utc": "2026-12-20T12:30:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-19T20:00:04Z",
+   "last_seen": "2026-12-19T20:37:10Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082697": {
@@ -17105,7 +17105,7 @@
    "competition": "瑞士超級聯賽",
    "kickoff_utc": "2026-12-20T13:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-19T20:00:04Z",
+   "last_seen": "2026-12-19T20:37:10Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082181": {
@@ -17160,7 +17160,7 @@
    "competition": "荷蘭甲組聯賽",
    "kickoff_utc": "2026-12-20T13:30:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-19T20:00:04Z",
+   "last_seen": "2026-12-19T20:37:10Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082113": {
@@ -17281,7 +17281,7 @@
    "competition": "日本皇后盃",
    "kickoff_utc": "2026-12-20T02:30:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-19T20:00:04Z",
+   "last_seen": "2026-12-19T20:37:10Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082624": {
@@ -17292,7 +17292,7 @@
    "competition": "日本皇后盃",
    "kickoff_utc": "2026-12-20T06:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-19T20:00:04Z",
+   "last_seen": "2026-12-19T20:37:10Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082677": {
@@ -17325,7 +17325,7 @@
    "competition": "意大利甲組聯賽",
    "kickoff_utc": "2026-12-20T14:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-19T20:00:04Z",
+   "last_seen": "2026-12-19T20:37:10Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082252": {
@@ -17336,7 +17336,7 @@
    "competition": "意大利甲組聯賽",
    "kickoff_utc": "2026-12-20T14:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-19T20:00:04Z",
+   "last_seen": "2026-12-19T20:37:10Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082293": {
@@ -17369,7 +17369,7 @@
    "competition": "比利時甲組聯賽",
    "kickoff_utc": "2026-12-20T15:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-19T20:00:04Z",
+   "last_seen": "2026-12-19T20:37:10Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082254": {
@@ -17413,7 +17413,7 @@
    "competition": "女子西班牙盃",
    "kickoff_utc": "2026-12-20T11:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-19T20:00:04Z",
+   "last_seen": "2026-12-19T20:37:10Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082698": {
@@ -17424,7 +17424,7 @@
    "competition": "女子西班牙盃",
    "kickoff_utc": "2026-12-20T11:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-19T20:00:04Z",
+   "last_seen": "2026-12-19T20:37:10Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082686": {
@@ -17435,7 +17435,7 @@
    "competition": "女子意大利盃",
    "kickoff_utc": "2026-12-20T11:30:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-19T20:00:04Z",
+   "last_seen": "2026-12-19T20:37:10Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082699": {
@@ -17446,7 +17446,7 @@
    "competition": "泰國甲組聯賽",
    "kickoff_utc": "2026-12-20T12:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-19T20:00:04Z",
+   "last_seen": "2026-12-19T20:37:10Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082595": {
@@ -17457,7 +17457,7 @@
    "competition": "女子英格蘭超級聯賽",
    "kickoff_utc": "2026-12-20T12:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-19T20:00:04Z",
+   "last_seen": "2026-12-19T20:37:10Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082238": {
@@ -17468,7 +17468,7 @@
    "competition": "女子西班牙盃",
    "kickoff_utc": "2026-12-20T12:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-19T20:00:04Z",
+   "last_seen": "2026-12-19T20:37:10Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082239": {
@@ -17479,7 +17479,7 @@
    "competition": "比利時甲組聯賽",
    "kickoff_utc": "2026-12-20T12:30:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-19T20:00:04Z",
+   "last_seen": "2026-12-19T20:37:10Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082242": {
@@ -17490,7 +17490,7 @@
    "competition": "西班牙乙組聯賽",
    "kickoff_utc": "2026-12-20T13:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-19T20:00:04Z",
+   "last_seen": "2026-12-19T20:37:10Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082701": {
@@ -17501,7 +17501,7 @@
    "competition": "南非超級聯賽",
    "kickoff_utc": "2026-12-20T13:30:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-19T20:00:04Z",
+   "last_seen": "2026-12-19T20:37:10Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082612": {
@@ -17512,7 +17512,7 @@
    "competition": "南非超級聯賽",
    "kickoff_utc": "2026-12-20T13:30:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-19T20:00:04Z",
+   "last_seen": "2026-12-19T20:37:10Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082700": {
@@ -17523,7 +17523,7 @@
    "competition": "南非超級聯賽",
    "kickoff_utc": "2026-12-20T13:30:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-19T20:00:04Z",
+   "last_seen": "2026-12-19T20:37:10Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082115": {
@@ -17534,7 +17534,7 @@
    "competition": "法國足總盃",
    "kickoff_utc": "2026-12-20T13:45:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-19T20:00:04Z",
+   "last_seen": "2026-12-19T20:37:10Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082702": {
@@ -17666,7 +17666,7 @@
    "competition": "法國足總盃",
    "kickoff_utc": "2026-12-20T13:45:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-19T20:00:04Z",
+   "last_seen": "2026-12-19T20:37:10Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082282": {
@@ -17699,7 +17699,7 @@
    "competition": "女子德國甲組聯賽",
    "kickoff_utc": "2026-12-20T15:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-19T20:00:04Z",
+   "last_seen": "2026-12-19T20:37:10Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082255": {
@@ -17710,7 +17710,7 @@
    "competition": "西班牙乙組聯賽",
    "kickoff_utc": "2026-12-20T15:15:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-19T20:00:04Z",
+   "last_seen": "2026-12-19T20:37:10Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082257": {
@@ -17721,7 +17721,7 @@
    "competition": "瑞士超級聯賽",
    "kickoff_utc": "2026-12-20T15:30:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-19T20:00:04Z",
+   "last_seen": "2026-12-19T20:37:10Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082609": {
@@ -17732,7 +17732,7 @@
    "competition": "瑞士超級聯賽",
    "kickoff_utc": "2026-12-20T15:30:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-19T20:00:04Z",
+   "last_seen": "2026-12-19T20:37:10Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082110": {
@@ -17743,7 +17743,7 @@
    "competition": "法國足總盃",
    "kickoff_utc": "2026-12-20T16:30:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-19T20:00:04Z",
+   "last_seen": "2026-12-19T20:37:10Z",
    "provider": "HKJC_GRAPHQL"
   }
  },
@@ -403936,39 +403936,43 @@
    "source_updated_at": "2026-12-18T11:30:01Z",
    "observed_at": "2026-12-19T20:00:04Z",
    "inplay": false
+  },
+  {
+   "source": "HKJC_GRAPHQL",
+   "match_id": "50082687",
+   "market": "HAD",
+   "line_id": "0",
+   "condition": "0.0",
+   "is_main_line": true,
+   "selection": "H",
+   "selection_name": "主隊勝",
+   "odds": 24.0,
+   "pool_status": "SELLINGSTARTED",
+   "line_status": "AVAILABLE",
+   "selection_status": "AVAILABLE",
+   "source_updated_at": "2026-12-19T11:30:00Z",
+   "observed_at": "2026-12-19T20:37:10Z",
+   "inplay": false
+  },
+  {
+   "source": "HKJC_GRAPHQL",
+   "match_id": "50082687",
+   "market": "HAD",
+   "line_id": "0",
+   "condition": "0.0",
+   "is_main_line": true,
+   "selection": "D",
+   "selection_name": "和",
+   "odds": 9.75,
+   "pool_status": "SELLINGSTARTED",
+   "line_status": "AVAILABLE",
+   "selection_status": "AVAILABLE",
+   "source_updated_at": "2026-12-19T11:30:00Z",
+   "observed_at": "2026-12-19T20:37:10Z",
+   "inplay": false
   }
  ],
  "runs": [
-  {
-   "time": "2026-12-13T20:23:31Z",
-   "requests": 5,
-   "matches_returned": 26,
-   "matches_with_odds": 21,
-   "quotes_received": 66,
-   "changes_saved": 7,
-   "partial": true,
-   "market_status": {
-    "HAD": {
-     "status": "ok",
-     "fixtures": 26,
-     "pools": 26
-    },
-    "HDC": {
-     "status": "ok",
-     "fixtures": 19,
-     "pools": 18
-    },
-    "HIL": {
-     "status": "error",
-     "http_status": 400
-    }
-   },
-   "quotes_by_market": {
-    "HAD": 36,
-    "HDC": 30,
-    "HIL": 0
-   }
-  },
   {
    "time": "2026-12-13T22:42:10Z",
    "requests": 5,
@@ -408476,6 +408480,35 @@
     "HAD": 78,
     "HDC": 92,
     "HIL": 142
+   }
+  },
+  {
+   "time": "2026-12-19T20:38:15Z",
+   "requests": 5,
+   "matches_returned": 60,
+   "matches_with_odds": 26,
+   "quotes_received": 78,
+   "changes_saved": 2,
+   "partial": true,
+   "market_status": {
+    "HAD": {
+     "status": "ok",
+     "fixtures": 60,
+     "pools": 59
+    },
+    "HDC": {
+     "status": "error",
+     "http_status": 400
+    },
+    "HIL": {
+     "status": "error",
+     "http_status": 400
+    }
+   },
+   "quotes_by_market": {
+    "HAD": 78,
+    "HDC": 0,
+    "HIL": 0
    }
   }
  ]
