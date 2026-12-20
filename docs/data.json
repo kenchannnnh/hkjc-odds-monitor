@@ -1,7 +1,7 @@
 {
  "schema_version": 2,
  "provider": "HKJC_GRAPHQL",
- "generated_at": "2026-12-20T21:30:32Z",
+ "generated_at": "2026-12-20T22:19:43Z",
  "matches": {
   "50080328": {
    "id": "50080328",
@@ -17688,7 +17688,7 @@
    "competition": "澳洲職業聯賽",
    "kickoff_utc": "2026-12-21T08:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-20T21:29:57Z",
+   "last_seen": "2026-12-20T22:19:39Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082687": {
@@ -17864,7 +17864,7 @@
    "competition": "沙特職業聯賽",
    "kickoff_utc": "2026-12-21T14:45:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-20T21:29:57Z",
+   "last_seen": "2026-12-20T22:19:39Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082718": {
@@ -17875,7 +17875,7 @@
    "competition": "挪威超級聯賽",
    "kickoff_utc": "2026-12-21T17:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-20T21:29:57Z",
+   "last_seen": "2026-12-20T22:19:39Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082717": {
@@ -17886,7 +17886,7 @@
    "competition": "沙特職業聯賽",
    "kickoff_utc": "2026-12-21T17:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-20T21:29:57Z",
+   "last_seen": "2026-12-20T22:19:39Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082629": {
@@ -17897,7 +17897,7 @@
    "competition": "女子德國甲組聯賽",
    "kickoff_utc": "2026-12-21T17:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-20T21:29:57Z",
+   "last_seen": "2026-12-20T22:19:39Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082350": {
@@ -17908,7 +17908,7 @@
    "competition": "葡萄牙超級聯賽",
    "kickoff_utc": "2026-12-21T18:45:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-20T21:29:57Z",
+   "last_seen": "2026-12-20T22:19:39Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082351": {
@@ -17919,7 +17919,7 @@
    "competition": "西班牙乙組聯賽",
    "kickoff_utc": "2026-12-21T19:30:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-20T21:29:57Z",
+   "last_seen": "2026-12-20T22:19:39Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082208": {
@@ -17930,7 +17930,7 @@
    "competition": "英格蘭超級聯賽",
    "kickoff_utc": "2026-12-21T20:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-20T21:29:57Z",
+   "last_seen": "2026-12-20T22:19:39Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082283": {
@@ -17941,7 +17941,7 @@
    "competition": "西班牙甲組聯賽",
    "kickoff_utc": "2026-12-21T20:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-20T21:29:57Z",
+   "last_seen": "2026-12-20T22:19:39Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082353": {
@@ -17952,7 +17952,7 @@
    "competition": "葡萄牙超級聯賽",
    "kickoff_utc": "2026-12-21T20:45:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-20T21:29:57Z",
+   "last_seen": "2026-12-20T22:19:39Z",
    "provider": "HKJC_GRAPHQL"
   }
  },
@@ -415114,37 +415114,6 @@
  ],
  "runs": [
   {
-   "time": "2026-12-16T04:23:23Z",
-   "requests": 3,
-   "matches_returned": 33,
-   "matches_with_odds": 31,
-   "quotes_received": 142,
-   "changes_saved": 28,
-   "partial": false,
-   "market_status": {
-    "HAD": {
-     "status": "ok",
-     "fixtures": 59,
-     "pools": 59
-    },
-    "HDC": {
-     "status": "ok",
-     "fixtures": 34,
-     "pools": 34
-    },
-    "HIL": {
-     "status": "ok",
-     "fixtures": 59,
-     "pools": 59
-    }
-   },
-   "quotes_by_market": {
-    "HAD": 36,
-    "HDC": 50,
-    "HIL": 56
-   }
-  },
-  {
    "time": "2026-12-16T05:11:17Z",
    "requests": 4,
    "matches_returned": 33,
@@ -419656,6 +419625,37 @@
      "status": "ok",
      "fixtures": 14,
      "pools": 14
+    }
+   },
+   "quotes_by_market": {
+    "HAD": 3,
+    "HDC": 20,
+    "HIL": 6
+   }
+  },
+  {
+   "time": "2026-12-20T22:19:43Z",
+   "requests": 3,
+   "matches_returned": 11,
+   "matches_with_odds": 10,
+   "quotes_received": 29,
+   "changes_saved": 0,
+   "partial": false,
+   "market_status": {
+    "HAD": {
+     "status": "ok",
+     "fixtures": 12,
+     "pools": 12
+    },
+    "HDC": {
+     "status": "ok",
+     "fixtures": 12,
+     "pools": 11
+    },
+    "HIL": {
+     "status": "ok",
+     "fixtures": 12,
+     "pools": 11
     }
    },
    "quotes_by_market": {
