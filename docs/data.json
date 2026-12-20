@@ -1,7 +1,7 @@
 {
  "schema_version": 2,
  "provider": "HKJC_GRAPHQL",
- "generated_at": "2026-12-20T19:15:56Z",
+ "generated_at": "2026-12-20T19:54:41Z",
  "matches": {
   "50080328": {
    "id": "50080328",
@@ -17853,7 +17853,7 @@
    "competition": "西班牙乙組聯賽",
    "kickoff_utc": "2026-12-20T20:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-20T19:15:22Z",
+   "last_seen": "2026-12-20T19:54:07Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082628": {
@@ -17875,7 +17875,7 @@
    "competition": "挪威超級聯賽",
    "kickoff_utc": "2026-12-21T17:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-20T19:15:22Z",
+   "last_seen": "2026-12-20T19:54:07Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082717": {
@@ -415076,39 +415076,43 @@
    "source_updated_at": "2026-12-18T11:30:01Z",
    "observed_at": "2026-12-20T19:15:22Z",
    "inplay": false
+  },
+  {
+   "source": "HKJC_GRAPHQL",
+   "match_id": "50082280",
+   "market": "HAD",
+   "line_id": "0",
+   "condition": "0.0",
+   "is_main_line": true,
+   "selection": "A",
+   "selection_name": "客隊勝",
+   "odds": 7.0,
+   "pool_status": "SELLINGSTARTED",
+   "line_status": "AVAILABLE",
+   "selection_status": "AVAILABLE",
+   "source_updated_at": "2026-12-18T11:30:01Z",
+   "observed_at": "2026-12-20T19:54:07Z",
+   "inplay": false
+  },
+  {
+   "source": "HKJC_GRAPHQL",
+   "match_id": "50082280",
+   "market": "HAD",
+   "line_id": "0",
+   "condition": "0.0",
+   "is_main_line": true,
+   "selection": "D",
+   "selection_name": "和",
+   "odds": 4.6,
+   "pool_status": "SELLINGSTARTED",
+   "line_status": "AVAILABLE",
+   "selection_status": "AVAILABLE",
+   "source_updated_at": "2026-12-18T11:30:01Z",
+   "observed_at": "2026-12-20T19:54:07Z",
+   "inplay": false
   }
  ],
  "runs": [
-  {
-   "time": "2026-12-16T02:07:01Z",
-   "requests": 3,
-   "matches_returned": 33,
-   "matches_with_odds": 31,
-   "quotes_received": 106,
-   "changes_saved": 9,
-   "partial": true,
-   "market_status": {
-    "HAD": {
-     "status": "error",
-     "http_status": 400
-    },
-    "HDC": {
-     "status": "ok",
-     "fixtures": 29,
-     "pools": 29
-    },
-    "HIL": {
-     "status": "ok",
-     "fixtures": 51,
-     "pools": 51
-    }
-   },
-   "quotes_by_market": {
-    "HAD": 0,
-    "HDC": 50,
-    "HIL": 56
-   }
-  },
   {
    "time": "2026-12-16T02:52:14Z",
    "requests": 3,
@@ -419626,6 +419630,36 @@
    "quotes_by_market": {
     "HAD": 0,
     "HDC": 26,
+    "HIL": 12
+   }
+  },
+  {
+   "time": "2026-12-20T19:54:41Z",
+   "requests": 4,
+   "matches_returned": 17,
+   "matches_with_odds": 2,
+   "quotes_received": 18,
+   "changes_saved": 2,
+   "partial": true,
+   "market_status": {
+    "HAD": {
+     "status": "ok",
+     "fixtures": 18,
+     "pools": 18
+    },
+    "HDC": {
+     "status": "error",
+     "http_status": 400
+    },
+    "HIL": {
+     "status": "ok",
+     "fixtures": 18,
+     "pools": 17
+    }
+   },
+   "quotes_by_market": {
+    "HAD": 6,
+    "HDC": 0,
     "HIL": 12
    }
   }
