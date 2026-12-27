@@ -1,7 +1,7 @@
 {
  "schema_version": 2,
  "provider": "HKJC_GRAPHQL",
- "generated_at": "2026-12-27T07:57:21Z",
+ "generated_at": "2026-12-27T15:15:42Z",
  "matches": {
   "50080328": {
    "id": "50080328",
@@ -19228,7 +19228,7 @@
    "competition": "卡塔爾星盃",
    "kickoff_utc": "2026-12-27T15:30:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-27T07:56:16Z",
+   "last_seen": "2026-12-27T15:15:07Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082923": {
@@ -19239,7 +19239,7 @@
    "competition": "卡塔爾星盃",
    "kickoff_utc": "2026-12-27T15:30:00Z",
    "status": "PREEVENT",
-   "last_seen": "2026-12-27T07:56:16Z",
+   "last_seen": "2026-12-27T15:15:07Z",
    "provider": "HKJC_GRAPHQL"
   }
  },
@@ -441047,39 +441047,264 @@
    "source_updated_at": "2026-12-26T01:00:02Z",
    "observed_at": "2026-12-27T07:56:16Z",
    "inplay": false
+  },
+  {
+   "source": "HKJC_GRAPHQL",
+   "match_id": "50082930",
+   "market": "HAD",
+   "line_id": "0",
+   "condition": "0.0",
+   "is_main_line": true,
+   "selection": "H",
+   "selection_name": "主隊勝",
+   "odds": 2.02,
+   "pool_status": "SELLINGSTARTED",
+   "line_status": "AVAILABLE",
+   "selection_status": "AVAILABLE",
+   "source_updated_at": "2026-12-27T04:00:05Z",
+   "observed_at": "2026-12-27T15:15:07Z",
+   "inplay": false
+  },
+  {
+   "source": "HKJC_GRAPHQL",
+   "match_id": "50082930",
+   "market": "HAD",
+   "line_id": "0",
+   "condition": "0.0",
+   "is_main_line": true,
+   "selection": "A",
+   "selection_name": "客隊勝",
+   "odds": 2.6,
+   "pool_status": "SELLINGSTARTED",
+   "line_status": "AVAILABLE",
+   "selection_status": "AVAILABLE",
+   "source_updated_at": "2026-12-27T04:00:05Z",
+   "observed_at": "2026-12-27T15:15:07Z",
+   "inplay": false
+  },
+  {
+   "source": "HKJC_GRAPHQL",
+   "match_id": "50082930",
+   "market": "HAD",
+   "line_id": "0",
+   "condition": "0.0",
+   "is_main_line": true,
+   "selection": "D",
+   "selection_name": "和",
+   "odds": 3.85,
+   "pool_status": "SELLINGSTARTED",
+   "line_status": "AVAILABLE",
+   "selection_status": "AVAILABLE",
+   "source_updated_at": "2026-12-27T04:00:05Z",
+   "observed_at": "2026-12-27T15:15:07Z",
+   "inplay": false
+  },
+  {
+   "source": "HKJC_GRAPHQL",
+   "match_id": "50082930",
+   "market": "HIL",
+   "line_id": "2",
+   "condition": "3.5",
+   "is_main_line": true,
+   "selection": "H",
+   "selection_name": "大",
+   "odds": 2.05,
+   "pool_status": "SELLINGSTARTED",
+   "line_status": "AVAILABLE",
+   "selection_status": "AVAILABLE",
+   "source_updated_at": "2026-12-27T04:00:05Z",
+   "observed_at": "2026-12-27T15:15:07Z",
+   "inplay": false
+  },
+  {
+   "source": "HKJC_GRAPHQL",
+   "match_id": "50082930",
+   "market": "HIL",
+   "line_id": "2",
+   "condition": "3.5",
+   "is_main_line": true,
+   "selection": "L",
+   "selection_name": "細",
+   "odds": 1.68,
+   "pool_status": "SELLINGSTARTED",
+   "line_status": "AVAILABLE",
+   "selection_status": "AVAILABLE",
+   "source_updated_at": "2026-12-27T04:00:05Z",
+   "observed_at": "2026-12-27T15:15:07Z",
+   "inplay": false
+  },
+  {
+   "source": "HKJC_GRAPHQL",
+   "match_id": "50082930",
+   "market": "HIL",
+   "line_id": "4",
+   "condition": "3.5/4.0",
+   "is_main_line": false,
+   "selection": "H",
+   "selection_name": "大",
+   "odds": 2.29,
+   "pool_status": "SELLINGSTARTED",
+   "line_status": "AVAILABLE",
+   "selection_status": "AVAILABLE",
+   "source_updated_at": "2026-12-27T04:00:05Z",
+   "observed_at": "2026-12-27T15:15:07Z",
+   "inplay": false
+  },
+  {
+   "source": "HKJC_GRAPHQL",
+   "match_id": "50082930",
+   "market": "HIL",
+   "line_id": "4",
+   "condition": "3.5/4.0",
+   "is_main_line": false,
+   "selection": "L",
+   "selection_name": "細",
+   "odds": 1.55,
+   "pool_status": "SELLINGSTARTED",
+   "line_status": "AVAILABLE",
+   "selection_status": "AVAILABLE",
+   "source_updated_at": "2026-12-27T04:00:05Z",
+   "observed_at": "2026-12-27T15:15:07Z",
+   "inplay": false
+  },
+  {
+   "source": "HKJC_GRAPHQL",
+   "match_id": "50082930",
+   "market": "HIL",
+   "line_id": "3",
+   "condition": "4.5",
+   "is_main_line": false,
+   "selection": "H",
+   "selection_name": "大",
+   "odds": 3.2,
+   "pool_status": "SELLINGSTARTED",
+   "line_status": "AVAILABLE",
+   "selection_status": "AVAILABLE",
+   "source_updated_at": "2026-12-27T04:00:05Z",
+   "observed_at": "2026-12-27T15:15:07Z",
+   "inplay": false
+  },
+  {
+   "source": "HKJC_GRAPHQL",
+   "match_id": "50082930",
+   "market": "HIL",
+   "line_id": "3",
+   "condition": "4.5",
+   "is_main_line": false,
+   "selection": "L",
+   "selection_name": "細",
+   "odds": 1.29,
+   "pool_status": "SELLINGSTARTED",
+   "line_status": "AVAILABLE",
+   "selection_status": "AVAILABLE",
+   "source_updated_at": "2026-12-27T04:00:05Z",
+   "observed_at": "2026-12-27T15:15:07Z",
+   "inplay": false
+  },
+  {
+   "source": "HKJC_GRAPHQL",
+   "match_id": "50082923",
+   "market": "HIL",
+   "line_id": "1",
+   "condition": "3.5",
+   "is_main_line": true,
+   "selection": "H",
+   "selection_name": "大",
+   "odds": 1.74,
+   "pool_status": "SELLINGSTARTED",
+   "line_status": "AVAILABLE",
+   "selection_status": "AVAILABLE",
+   "source_updated_at": "2026-12-27T04:00:05Z",
+   "observed_at": "2026-12-27T15:15:07Z",
+   "inplay": false
+  },
+  {
+   "source": "HKJC_GRAPHQL",
+   "match_id": "50082923",
+   "market": "HIL",
+   "line_id": "1",
+   "condition": "3.5",
+   "is_main_line": true,
+   "selection": "L",
+   "selection_name": "細",
+   "odds": 1.97,
+   "pool_status": "SELLINGSTARTED",
+   "line_status": "AVAILABLE",
+   "selection_status": "AVAILABLE",
+   "source_updated_at": "2026-12-27T04:00:05Z",
+   "observed_at": "2026-12-27T15:15:07Z",
+   "inplay": false
+  },
+  {
+   "source": "HKJC_GRAPHQL",
+   "match_id": "50082923",
+   "market": "HIL",
+   "line_id": "2",
+   "condition": "3.5/4.0",
+   "is_main_line": false,
+   "selection": "H",
+   "selection_name": "大",
+   "odds": 1.91,
+   "pool_status": "SELLINGSTARTED",
+   "line_status": "AVAILABLE",
+   "selection_status": "AVAILABLE",
+   "source_updated_at": "2026-12-27T04:00:05Z",
+   "observed_at": "2026-12-27T15:15:07Z",
+   "inplay": false
+  },
+  {
+   "source": "HKJC_GRAPHQL",
+   "match_id": "50082923",
+   "market": "HIL",
+   "line_id": "2",
+   "condition": "3.5/4.0",
+   "is_main_line": false,
+   "selection": "L",
+   "selection_name": "細",
+   "odds": 1.79,
+   "pool_status": "SELLINGSTARTED",
+   "line_status": "AVAILABLE",
+   "selection_status": "AVAILABLE",
+   "source_updated_at": "2026-12-27T04:00:05Z",
+   "observed_at": "2026-12-27T15:15:07Z",
+   "inplay": false
+  },
+  {
+   "source": "HKJC_GRAPHQL",
+   "match_id": "50082923",
+   "market": "HIL",
+   "line_id": "3",
+   "condition": "4.5",
+   "is_main_line": false,
+   "selection": "H",
+   "selection_name": "大",
+   "odds": 2.68,
+   "pool_status": "SELLINGSTARTED",
+   "line_status": "AVAILABLE",
+   "selection_status": "AVAILABLE",
+   "source_updated_at": "2026-12-27T04:00:05Z",
+   "observed_at": "2026-12-27T15:15:07Z",
+   "inplay": false
+  },
+  {
+   "source": "HKJC_GRAPHQL",
+   "match_id": "50082923",
+   "market": "HIL",
+   "line_id": "3",
+   "condition": "4.5",
+   "is_main_line": false,
+   "selection": "L",
+   "selection_name": "細",
+   "odds": 1.4,
+   "pool_status": "SELLINGSTARTED",
+   "line_status": "AVAILABLE",
+   "selection_status": "AVAILABLE",
+   "source_updated_at": "2026-12-27T04:00:05Z",
+   "observed_at": "2026-12-27T15:15:07Z",
+   "inplay": false
   }
  ],
  "runs": [
-  {
-   "time": "2026-12-17T00:58:54Z",
-   "requests": 4,
-   "matches_returned": 25,
-   "matches_with_odds": 23,
-   "quotes_received": 64,
-   "changes_saved": 2,
-   "partial": true,
-   "market_status": {
-    "HAD": {
-     "status": "ok",
-     "fixtures": 33,
-     "pools": 33
-    },
-    "HDC": {
-     "status": "ok",
-     "fixtures": 17,
-     "pools": 17
-    },
-    "HIL": {
-     "status": "error",
-     "http_status": 400
-    }
-   },
-   "quotes_by_market": {
-    "HAD": 42,
-    "HDC": 22,
-    "HIL": 0
-   }
-  },
   {
    "time": "2026-12-17T01:54:37Z",
    "requests": 5,
@@ -445603,6 +445828,36 @@
     "HAD": 9,
     "HDC": 60,
     "HIL": 0
+   }
+  },
+  {
+   "time": "2026-12-27T15:15:42Z",
+   "requests": 4,
+   "matches_returned": 16,
+   "matches_with_odds": 2,
+   "quotes_received": 18,
+   "changes_saved": 15,
+   "partial": true,
+   "market_status": {
+    "HAD": {
+     "status": "ok",
+     "fixtures": 53,
+     "pools": 53
+    },
+    "HDC": {
+     "status": "error",
+     "http_status": 400
+    },
+    "HIL": {
+     "status": "ok",
+     "fixtures": 53,
+     "pools": 53
+    }
+   },
+   "quotes_by_market": {
+    "HAD": 6,
+    "HDC": 0,
+    "HIL": 12
    }
   }
  ]
