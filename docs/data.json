@@ -1,7 +1,7 @@
 {
  "schema_version": 2,
  "provider": "HKJC_GRAPHQL",
- "generated_at": "2027-01-01T20:40:31Z",
+ "generated_at": "2027-01-02T01:42:40Z",
  "matches": {
   "50080328": {
    "id": "50080328",
@@ -20449,7 +20449,7 @@
    "competition": "澳洲職業聯賽",
    "kickoff_utc": "2027-01-02T04:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082821": {
@@ -20460,7 +20460,7 @@
    "competition": "女子澳洲職業聯賽",
    "kickoff_utc": "2027-01-02T05:50:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082822": {
@@ -20471,7 +20471,7 @@
    "competition": "女子澳洲職業聯賽",
    "kickoff_utc": "2027-01-02T06:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082823": {
@@ -20482,7 +20482,7 @@
    "competition": "女子澳洲職業聯賽",
    "kickoff_utc": "2027-01-02T07:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082824": {
@@ -20493,7 +20493,7 @@
    "competition": "澳洲職業聯賽",
    "kickoff_utc": "2027-01-02T08:40:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082553": {
@@ -20504,7 +20504,7 @@
    "competition": "意大利甲組聯賽",
    "kickoff_utc": "2027-01-02T11:30:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082811": {
@@ -20515,7 +20515,7 @@
    "competition": "英格蘭超級聯賽",
    "kickoff_utc": "2027-01-02T12:30:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50083143": {
@@ -20526,7 +20526,7 @@
    "competition": "蘇格蘭超級聯賽",
    "kickoff_utc": "2027-01-02T12:30:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50083157": {
@@ -20537,7 +20537,7 @@
    "competition": "阿聯酋職業聯賽",
    "kickoff_utc": "2027-01-02T12:55:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50083159": {
@@ -20548,7 +20548,7 @@
    "competition": "阿聯酋職業聯賽",
    "kickoff_utc": "2027-01-02T12:55:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082596": {
@@ -20559,7 +20559,7 @@
    "competition": "西班牙甲組聯賽",
    "kickoff_utc": "2027-01-02T13:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50083164": {
@@ -20570,7 +20570,7 @@
    "competition": "卡塔爾王子盃",
    "kickoff_utc": "2027-01-02T13:15:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50083136": {
@@ -20581,7 +20581,7 @@
    "competition": "沙特職業聯賽",
    "kickoff_utc": "2027-01-02T13:30:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082554": {
@@ -20592,7 +20592,7 @@
    "competition": "意大利甲組聯賽",
    "kickoff_utc": "2027-01-02T14:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082559": {
@@ -20603,7 +20603,7 @@
    "competition": "意大利甲組聯賽",
    "kickoff_utc": "2027-01-02T14:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50083137": {
@@ -20614,7 +20614,7 @@
    "competition": "沙特職業聯賽",
    "kickoff_utc": "2027-01-02T14:55:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082810": {
@@ -20625,7 +20625,7 @@
    "competition": "英格蘭超級聯賽",
    "kickoff_utc": "2027-01-02T15:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50083148": {
@@ -20636,7 +20636,7 @@
    "competition": "英格蘭超級聯賽",
    "kickoff_utc": "2027-01-02T15:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50083147": {
@@ -20647,7 +20647,7 @@
    "competition": "英格蘭超級聯賽",
    "kickoff_utc": "2027-01-02T15:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50083152": {
@@ -20658,7 +20658,7 @@
    "competition": "英格蘭超級聯賽",
    "kickoff_utc": "2027-01-02T15:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082817": {
@@ -20669,7 +20669,7 @@
    "competition": "英格蘭超級聯賽",
    "kickoff_utc": "2027-01-02T15:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082599": {
@@ -20680,7 +20680,7 @@
    "competition": "西班牙甲組聯賽",
    "kickoff_utc": "2027-01-02T15:15:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082825": {
@@ -20691,7 +20691,7 @@
    "competition": "西班牙乙組聯賽",
    "kickoff_utc": "2027-01-02T13:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50083140": {
@@ -20702,7 +20702,7 @@
    "competition": "蘇格蘭超級聯賽",
    "kickoff_utc": "2027-01-02T15:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50083142": {
@@ -20713,7 +20713,7 @@
    "competition": "蘇格蘭超級聯賽",
    "kickoff_utc": "2027-01-02T15:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50083141": {
@@ -20724,7 +20724,7 @@
    "competition": "蘇格蘭超級聯賽",
    "kickoff_utc": "2027-01-02T15:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50083155": {
@@ -20735,7 +20735,7 @@
    "competition": "英格蘭甲組聯賽",
    "kickoff_utc": "2027-01-02T15:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50083154": {
@@ -20746,7 +20746,7 @@
    "competition": "英格蘭甲組聯賽",
    "kickoff_utc": "2027-01-02T15:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50083153": {
@@ -20757,7 +20757,7 @@
    "competition": "英格蘭甲組聯賽",
    "kickoff_utc": "2027-01-02T15:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50083139": {
@@ -20768,7 +20768,7 @@
    "competition": "英格蘭乙組聯賽",
    "kickoff_utc": "2027-01-02T15:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50083138": {
@@ -20779,7 +20779,7 @@
    "competition": "英格蘭乙組聯賽",
    "kickoff_utc": "2027-01-02T15:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082831": {
@@ -20790,7 +20790,7 @@
    "competition": "西班牙乙組聯賽",
    "kickoff_utc": "2027-01-02T15:15:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082328": {
@@ -20801,7 +20801,7 @@
    "competition": "法國甲組聯賽",
    "kickoff_utc": "2027-01-02T16:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50083158": {
@@ -20812,7 +20812,7 @@
    "competition": "阿聯酋職業聯賽",
    "kickoff_utc": "2027-01-02T16:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50083163": {
@@ -20823,7 +20823,7 @@
    "competition": "卡塔爾王子盃",
    "kickoff_utc": "2027-01-02T16:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50083145": {
@@ -20834,7 +20834,7 @@
    "competition": "沙特職業聯賽",
    "kickoff_utc": "2027-01-02T16:30:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082558": {
@@ -20845,7 +20845,7 @@
    "competition": "意大利甲組聯賽",
    "kickoff_utc": "2027-01-02T17:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082818": {
@@ -20856,7 +20856,7 @@
    "competition": "英格蘭超級聯賽",
    "kickoff_utc": "2027-01-02T17:30:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082598": {
@@ -20867,7 +20867,7 @@
    "competition": "西班牙甲組聯賽",
    "kickoff_utc": "2027-01-02T17:30:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082863": {
@@ -20878,7 +20878,7 @@
    "competition": "西班牙乙組聯賽",
    "kickoff_utc": "2027-01-02T17:30:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082874": {
@@ -20889,7 +20889,7 @@
    "competition": "法國乙組聯賽",
    "kickoff_utc": "2027-01-02T18:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082875": {
@@ -20900,7 +20900,7 @@
    "competition": "法國乙組聯賽",
    "kickoff_utc": "2027-01-02T18:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082872": {
@@ -20911,7 +20911,7 @@
    "competition": "法國乙組聯賽",
    "kickoff_utc": "2027-01-02T18:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082870": {
@@ -20922,7 +20922,7 @@
    "competition": "法國乙組聯賽",
    "kickoff_utc": "2027-01-02T18:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082873": {
@@ -20933,7 +20933,7 @@
    "competition": "法國乙組聯賽",
    "kickoff_utc": "2027-01-02T18:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082871": {
@@ -20944,7 +20944,7 @@
    "competition": "法國乙組聯賽",
    "kickoff_utc": "2027-01-02T18:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082551": {
@@ -20955,7 +20955,7 @@
    "competition": "意大利甲組聯賽",
    "kickoff_utc": "2027-01-02T19:45:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082600": {
@@ -20966,7 +20966,7 @@
    "competition": "西班牙甲組聯賽",
    "kickoff_utc": "2027-01-02T20:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082326": {
@@ -20977,7 +20977,7 @@
    "competition": "法國甲組聯賽",
    "kickoff_utc": "2027-01-02T20:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082325": {
@@ -20988,7 +20988,7 @@
    "competition": "法國甲組聯賽",
    "kickoff_utc": "2027-01-02T20:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082324": {
@@ -20999,7 +20999,7 @@
    "competition": "法國甲組聯賽",
    "kickoff_utc": "2027-01-02T20:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082323": {
@@ -21010,7 +21010,7 @@
    "competition": "法國甲組聯賽",
    "kickoff_utc": "2027-01-02T20:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082947": {
@@ -21021,7 +21021,7 @@
    "competition": "葡萄牙超級聯賽",
    "kickoff_utc": "2027-01-02T20:30:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082887": {
@@ -21032,7 +21032,7 @@
    "competition": "澳洲職業聯賽",
    "kickoff_utc": "2027-01-03T06:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082557": {
@@ -21043,7 +21043,7 @@
    "competition": "意大利甲組聯賽",
    "kickoff_utc": "2027-01-03T11:30:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50083192": {
@@ -21054,7 +21054,7 @@
    "competition": "泰國甲組聯賽",
    "kickoff_utc": "2027-01-03T12:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50083146": {
@@ -21065,7 +21065,7 @@
    "competition": "蘇格蘭超級聯賽",
    "kickoff_utc": "2027-01-03T12:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082597": {
@@ -21076,7 +21076,7 @@
    "competition": "西班牙甲組聯賽",
    "kickoff_utc": "2027-01-03T13:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082897": {
@@ -21087,7 +21087,7 @@
    "competition": "西班牙乙組聯賽",
    "kickoff_utc": "2027-01-03T13:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50083151": {
@@ -21098,7 +21098,7 @@
    "competition": "英格蘭超級聯賽",
    "kickoff_utc": "2027-01-03T14:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082556": {
@@ -21109,7 +21109,7 @@
    "competition": "意大利甲組聯賽",
    "kickoff_utc": "2027-01-03T14:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082898": {
@@ -21120,7 +21120,7 @@
    "competition": "意大利甲組聯賽",
    "kickoff_utc": "2027-01-03T14:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082364": {
@@ -21131,7 +21131,7 @@
    "competition": "法國甲組聯賽",
    "kickoff_utc": "2027-01-03T14:00:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50083150": {
@@ -21142,7 +21142,7 @@
    "competition": "蘇格蘭超級聯賽",
    "kickoff_utc": "2027-01-03T14:30:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082607": {
@@ -21153,7 +21153,7 @@
    "competition": "西班牙甲組聯賽",
    "kickoff_utc": "2027-01-03T15:15:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   },
   "50082908": {
@@ -21164,7 +21164,7 @@
    "competition": "葡萄牙超級聯賽",
    "kickoff_utc": "2027-01-03T15:30:00Z",
    "status": "PREEVENT",
-   "last_seen": "2027-01-01T20:39:26Z",
+   "last_seen": "2027-01-02T01:42:36Z",
    "provider": "HKJC_GRAPHQL"
   }
  },
@@ -469543,39 +469543,281 @@
    "source_updated_at": "2027-01-01T00:00:02Z",
    "observed_at": "2027-01-01T20:39:26Z",
    "inplay": false
+  },
+  {
+   "source": "HKJC_GRAPHQL",
+   "match_id": "50082820",
+   "market": "HDC",
+   "line_id": "1",
+   "condition": "-0.5/-1.0",
+   "is_main_line": true,
+   "selection": "H",
+   "selection_name": "主隊勝",
+   "odds": 1.93,
+   "pool_status": "SELLINGSTARTED",
+   "line_status": "AVAILABLE",
+   "selection_status": "AVAILABLE",
+   "source_updated_at": "2027-01-01T00:00:02Z",
+   "observed_at": "2027-01-02T01:42:36Z",
+   "inplay": false
+  },
+  {
+   "source": "HKJC_GRAPHQL",
+   "match_id": "50082820",
+   "market": "HDC",
+   "line_id": "1",
+   "condition": "-0.5/-1.0",
+   "is_main_line": true,
+   "selection": "A",
+   "selection_name": "客隊勝",
+   "odds": 1.83,
+   "pool_status": "SELLINGSTARTED",
+   "line_status": "AVAILABLE",
+   "selection_status": "AVAILABLE",
+   "source_updated_at": "2027-01-01T00:00:02Z",
+   "observed_at": "2027-01-02T01:42:36Z",
+   "inplay": false
+  },
+  {
+   "source": "HKJC_GRAPHQL",
+   "match_id": "50082822",
+   "market": "HDC",
+   "line_id": "2",
+   "condition": "0.0",
+   "is_main_line": true,
+   "selection": "H",
+   "selection_name": "主隊勝",
+   "odds": 1.73,
+   "pool_status": "SELLINGSTARTED",
+   "line_status": "AVAILABLE",
+   "selection_status": "AVAILABLE",
+   "source_updated_at": "2027-01-01T00:00:02Z",
+   "observed_at": "2027-01-02T01:42:36Z",
+   "inplay": false
+  },
+  {
+   "source": "HKJC_GRAPHQL",
+   "match_id": "50082822",
+   "market": "HDC",
+   "line_id": "2",
+   "condition": "0.0",
+   "is_main_line": true,
+   "selection": "A",
+   "selection_name": "客隊勝",
+   "odds": 1.98,
+   "pool_status": "SELLINGSTARTED",
+   "line_status": "AVAILABLE",
+   "selection_status": "AVAILABLE",
+   "source_updated_at": "2027-01-01T00:00:02Z",
+   "observed_at": "2027-01-02T01:42:36Z",
+   "inplay": false
+  },
+  {
+   "source": "HKJC_GRAPHQL",
+   "match_id": "50082822",
+   "market": "HDC",
+   "line_id": "1",
+   "condition": "0.0/-0.5",
+   "is_main_line": false,
+   "selection": "H",
+   "selection_name": "主隊勝",
+   "odds": 2.1,
+   "pool_status": "SELLINGSTARTED",
+   "line_status": "SUSPENDED",
+   "selection_status": "AVAILABLE",
+   "source_updated_at": "2027-01-01T00:00:02Z",
+   "observed_at": "2027-01-02T01:42:36Z",
+   "inplay": false
+  },
+  {
+   "source": "HKJC_GRAPHQL",
+   "match_id": "50082822",
+   "market": "HDC",
+   "line_id": "1",
+   "condition": "0.0/-0.5",
+   "is_main_line": false,
+   "selection": "A",
+   "selection_name": "客隊勝",
+   "odds": 1.65,
+   "pool_status": "SELLINGSTARTED",
+   "line_status": "SUSPENDED",
+   "selection_status": "AVAILABLE",
+   "source_updated_at": "2027-01-01T00:00:02Z",
+   "observed_at": "2027-01-02T01:42:36Z",
+   "inplay": false
+  },
+  {
+   "source": "HKJC_GRAPHQL",
+   "match_id": "50082824",
+   "market": "HDC",
+   "line_id": "1",
+   "condition": "-0.5/-1.0",
+   "is_main_line": true,
+   "selection": "H",
+   "selection_name": "主隊勝",
+   "odds": 1.83,
+   "pool_status": "SELLINGSTARTED",
+   "line_status": "AVAILABLE",
+   "selection_status": "AVAILABLE",
+   "source_updated_at": "2027-01-01T00:00:02Z",
+   "observed_at": "2027-01-02T01:42:36Z",
+   "inplay": false
+  },
+  {
+   "source": "HKJC_GRAPHQL",
+   "match_id": "50082824",
+   "market": "HDC",
+   "line_id": "1",
+   "condition": "-0.5/-1.0",
+   "is_main_line": true,
+   "selection": "A",
+   "selection_name": "客隊勝",
+   "odds": 1.93,
+   "pool_status": "SELLINGSTARTED",
+   "line_status": "AVAILABLE",
+   "selection_status": "AVAILABLE",
+   "source_updated_at": "2027-01-01T00:00:02Z",
+   "observed_at": "2027-01-02T01:42:36Z",
+   "inplay": false
+  },
+  {
+   "source": "HKJC_GRAPHQL",
+   "match_id": "50083143",
+   "market": "HDC",
+   "line_id": "1",
+   "condition": "0.0/+0.5",
+   "is_main_line": true,
+   "selection": "H",
+   "selection_name": "主隊勝",
+   "odds": 1.84,
+   "pool_status": "SELLINGSTARTED",
+   "line_status": "AVAILABLE",
+   "selection_status": "AVAILABLE",
+   "source_updated_at": "2027-01-01T00:00:02Z",
+   "observed_at": "2027-01-02T01:42:36Z",
+   "inplay": false
+  },
+  {
+   "source": "HKJC_GRAPHQL",
+   "match_id": "50083143",
+   "market": "HDC",
+   "line_id": "1",
+   "condition": "0.0/+0.5",
+   "is_main_line": true,
+   "selection": "A",
+   "selection_name": "客隊勝",
+   "odds": 1.92,
+   "pool_status": "SELLINGSTARTED",
+   "line_status": "AVAILABLE",
+   "selection_status": "AVAILABLE",
+   "source_updated_at": "2027-01-01T00:00:02Z",
+   "observed_at": "2027-01-02T01:42:36Z",
+   "inplay": false
+  },
+  {
+   "source": "HKJC_GRAPHQL",
+   "match_id": "50082810",
+   "market": "HDC",
+   "line_id": "1",
+   "condition": "-2.0",
+   "is_main_line": true,
+   "selection": "H",
+   "selection_name": "主隊勝",
+   "odds": 1.92,
+   "pool_status": "SELLINGSTARTED",
+   "line_status": "AVAILABLE",
+   "selection_status": "AVAILABLE",
+   "source_updated_at": "2027-01-01T00:00:02Z",
+   "observed_at": "2027-01-02T01:42:36Z",
+   "inplay": false
+  },
+  {
+   "source": "HKJC_GRAPHQL",
+   "match_id": "50082810",
+   "market": "HDC",
+   "line_id": "1",
+   "condition": "-2.0",
+   "is_main_line": true,
+   "selection": "A",
+   "selection_name": "客隊勝",
+   "odds": 1.84,
+   "pool_status": "SELLINGSTARTED",
+   "line_status": "AVAILABLE",
+   "selection_status": "AVAILABLE",
+   "source_updated_at": "2027-01-01T00:00:02Z",
+   "observed_at": "2027-01-02T01:42:36Z",
+   "inplay": false
+  },
+  {
+   "source": "HKJC_GRAPHQL",
+   "match_id": "50083147",
+   "market": "HDC",
+   "line_id": "2",
+   "condition": "-1.0",
+   "is_main_line": true,
+   "selection": "H",
+   "selection_name": "主隊勝",
+   "odds": 1.91,
+   "pool_status": "SELLINGSTARTED",
+   "line_status": "AVAILABLE",
+   "selection_status": "AVAILABLE",
+   "source_updated_at": "2027-01-01T00:00:02Z",
+   "observed_at": "2027-01-02T01:42:36Z",
+   "inplay": false
+  },
+  {
+   "source": "HKJC_GRAPHQL",
+   "match_id": "50083147",
+   "market": "HDC",
+   "line_id": "2",
+   "condition": "-1.0",
+   "is_main_line": true,
+   "selection": "A",
+   "selection_name": "客隊勝",
+   "odds": 1.85,
+   "pool_status": "SELLINGSTARTED",
+   "line_status": "AVAILABLE",
+   "selection_status": "AVAILABLE",
+   "source_updated_at": "2027-01-01T00:00:02Z",
+   "observed_at": "2027-01-02T01:42:36Z",
+   "inplay": false
+  },
+  {
+   "source": "HKJC_GRAPHQL",
+   "match_id": "50083147",
+   "market": "HDC",
+   "line_id": "1",
+   "condition": "-0.5/-1.0",
+   "is_main_line": false,
+   "selection": "H",
+   "selection_name": "主隊勝",
+   "odds": 1.76,
+   "pool_status": "SELLINGSTARTED",
+   "line_status": "SUSPENDED",
+   "selection_status": "AVAILABLE",
+   "source_updated_at": "2027-01-01T00:00:02Z",
+   "observed_at": "2027-01-02T01:42:36Z",
+   "inplay": false
+  },
+  {
+   "source": "HKJC_GRAPHQL",
+   "match_id": "50083147",
+   "market": "HDC",
+   "line_id": "1",
+   "condition": "-0.5/-1.0",
+   "is_main_line": false,
+   "selection": "A",
+   "selection_name": "客隊勝",
+   "odds": 2.02,
+   "pool_status": "SELLINGSTARTED",
+   "line_status": "SUSPENDED",
+   "selection_status": "AVAILABLE",
+   "source_updated_at": "2027-01-01T00:00:02Z",
+   "observed_at": "2027-01-02T01:42:36Z",
+   "inplay": false
   }
  ],
  "runs": [
-  {
-   "time": "2026-12-17T17:24:23Z",
-   "requests": 4,
-   "matches_returned": 79,
-   "matches_with_odds": 74,
-   "quotes_received": 193,
-   "changes_saved": 33,
-   "partial": true,
-   "market_status": {
-    "HAD": {
-     "status": "ok",
-     "fixtures": 60,
-     "pools": 60
-    },
-    "HDC": {
-     "status": "ok",
-     "fixtures": 60,
-     "pools": 60
-    },
-    "HIL": {
-     "status": "error",
-     "http_status": 400
-    }
-   },
-   "quotes_by_market": {
-    "HAD": 81,
-    "HDC": 112,
-    "HIL": 0
-   }
-  },
   {
    "time": "2026-12-17T18:02:33Z",
    "requests": 4,
@@ -474110,6 +474352,37 @@
    "quotes_by_market": {
     "HAD": 66,
     "HDC": 90,
+    "HIL": 132
+   }
+  },
+  {
+   "time": "2027-01-02T01:42:40Z",
+   "requests": 3,
+   "matches_returned": 66,
+   "matches_with_odds": 66,
+   "quotes_received": 292,
+   "changes_saved": 16,
+   "partial": false,
+   "market_status": {
+    "HAD": {
+     "status": "ok",
+     "fixtures": 60,
+     "pools": 60
+    },
+    "HDC": {
+     "status": "ok",
+     "fixtures": 60,
+     "pools": 60
+    },
+    "HIL": {
+     "status": "ok",
+     "fixtures": 60,
+     "pools": 60
+    }
+   },
+   "quotes_by_market": {
+    "HAD": 66,
+    "HDC": 94,
     "HIL": 132
    }
   }
